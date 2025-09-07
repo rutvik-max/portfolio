@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rutvik Kachhiya — Portfolio</title>
+  <meta name="description" content="Portfolio of Rutvik Kachhiya — Software Devloper, ML engineer, App Dev." />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Feather icons for lightweight icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav container">
+      <div class="brand">Rutvik Kachhiya</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="btn-ghost" href="#resume">Resume</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Open menu">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container" id="home">
+      <div class="hero-left">
+        <div class="eyebrow">Hi, I'm</div>
+        <h1 class="name">Rutvik Kachhiya</h1>
+        <div class="typed" id="typed"></div>
+        <p class="lead">
+          Research Consultant at WorldQuant Brain. I build ML pipelines, scalable data systems, and production-ready software tools for research and trading, with a focus on applying software engineering to machine learning. See highlights below.
+        </p>
+        <div class="cta-row">
+          <a class="btn-primary" href="#projects">See Projects</a>
+          <a class="btn-outline" href="mailto:kachhiyarutvik04@gmail.com">Get in touch</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="num" data-target="5">0</div>
+            <div class="label">Predictive models</div>
+          </div>
+          <div class="stat">
+            <div class="num" data-target="6">0</div>
+            <div class="label">Faster research pipelines (%)</div>
+          </div>
+          <div class="stat">
+            <div class="num" data-target="400+">0</div>
+            <div class="label">Coding problems solved</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="card-profile">
+          <img src="assets/profile.jpg" alt="Rutvik" />
+          <div class="profile-info">
+            <h3>Rutvik Kachhiya</h3>
+            <p>Undergrad @ IIT Patna (B.Tech, expected 2026) · Software Engineering · ML</p>
+            <div class="links">
+              <a href="https://github.com/rutvik-max" target="_blank">GitHub</a>
+              <a href="https://www.linkedin.com/in/rutvikkachhiya/" target="_blank">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="container section fade-up">
+      <h2>About</h2>
+      <div class="about-grid">
+        <div>
+          <h3>Who am I</h3>
+          <p>
+            I’m a B.Tech student at the Indian Institute of Technology, Patna (expected 2026), currently working as a Research Consultant at WorldQuant Brain. I’m especially interested in roles at the intersection of machine learning and software engineering, where I can build scalable, reliable, and impactful ML-driven applications.
+          </p>
+
+          <h4>Contact</h4>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:kachhiyarutvik04@gmail.com">kachhiyarutvik04@gmail.com</a></li>
+            <li><strong>Phone:</strong> +91 6352438282</li>
+            <li><strong>Location:</strong> Surat, Gujarat, India</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Education</h3>
+          <div class="card-mini">
+            <h4>Indian Institute Of Technology, Patna</h4>
+            <p>Bachelor of Technology — expected May 2026. Current 6th semester Percentage ~78%.</p>
+            <small>Relevant coursework: Programming & Data Structures, OOPS,  Introduction to Data Analytics, Introduction to Machine Learning, Python
+ Programming, Linear Algebra, Calculus, Statistics, Complex Analysis, Communication.</small>
+          </div>
+
+          <h3>Roles</h3>
+          <ul>
+            <li>Research Consultant @ WorldQuant Brain (Dec 2023 – Present). </li>
+            <li>Coordinator, Team Phoenix — IIT Patna Robocon.</li>
+            <li>Core Member, Tinkers Lab — RNA.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE / TIMELINE -->
+    <section id="experience" class="container section fade-up">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="dot"></div>
+          <div class="timeline-content">
+            <h3>Research Consultant — WorldQuant Brain</h3>
+            <span class="meta">Dec 2023 — Present</span>
+            <ul>
+              <li>Designed & optimized 15+ predictive models (alpha factors) improving backtested Sharpe up to 12%.</li>
+              <li>Automated data preprocessing & feature engineering, reducing experiment runtime ~25%.</li>
+              <li>Contributed to production-ready ML pipelines for algorithmic trading systems.</li>
+            </ul>
+            <small></small>
+          </div>
+        </div>
+
+        <!-- Add more timeline items if needed -->
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="container section fade-up">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="assets/project1.jpg" alt="Smart Document Analytics">
+          <div class="project-body">
+            <h3>Smart Document Analytics</h3>
+            <p>PDF processing system that extracts structured outlines & persona-driven ranking. Built with Transformers, FastAPI, and SQLite. Containerized for CPU-only inference.</p>
+            <div class="project-links">
+              <a href="https://github.com/rutvik-max/DataAlchemist-csv-cleaner-nlp-rule-engine" target="_blank">GitHub</a>
+              <button class="btn-small" data-project="doc">Details</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/project2.png" alt="StockWatch">
+          <div class="project-body">
+            <h3>StockWatch (Android)</h3>
+            <p>Real-time stock & ETF tracking app in Kotlin with dark/light mode, multi-watchlist, and live charts.</p>
+            <div class="project-links">
+              <a href="https://github.com/rutvik-max/StockBrokingApp" target="_blank">GitHub</a>
+              <button class="btn-small" data-project="stock">Details</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/project3.jpg" alt="Resource Allocator">
+          <div class="project-body">
+            <h3>Smart Resource Allocation Configurator</h3>
+            <p>Next.js + PyTorch app to automate resource allocation and data cleaning with AI-assisted suggestions.</p>
+            <div class="project-links">
+              <a href="https://github.com/rutvik-max/DataAlchemist-csv-cleaner-nlp-rule-engine" target="_blank">GitHub</a>
+              <button class="btn-small" data-project="alloc">Details</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="container section fade-up">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+      
+        <div class="skill">
+          <div class="skill-head">
+            <h4>C++/C, Python, Kotlin</h4>
+            <span>Advanced</span>
+          </div>
+          <div class="bar">
+            <div class="fill" style="--width:90%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-head">
+            <h4>Machine Learning, TensorFlow, PyTorch, Transformers, LangChain, FastAPI </h4>
+            <span>Advanced</span>
+          </div>
+          <div class="bar">
+            <div class="fill" style="--width:92%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-head">
+            <h4>Databases: SQL(MySQL)</h4>
+            <span>Intermediate</span>
+          </div>
+          <div class="bar">
+            <div class="fill" style="--width:92%"></div>
+          </div>
+        </div>
+
+        <!-- <div class="skill">
+          <div class="skill-head">
+            <h4>C++ / Systems</h4>
+            <span>Intermediate</span>
+          </div>
+          <div class="bar">
+            <div class="fill" style="--width:70%"></div>
+          </div>
+        </div> -->
+      </div>
+
+      <div class="certs">
+        <h4>Selected Certifications</h4>
+        <ul>
+          <li>Machine Learning & Deep Learning — Auro.Edu</li>
+          <li>Robocon Participation Certificate — Team Phoenix, IIT Patna</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container section fade-up">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <form id="contactForm" class="card-form">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" placeholder="Let's build something..." required></textarea>
+          </label>
+          <div class="form-row">
+            <button type="submit" class="btn-primary">Send</button>
+            <a class="btn-outline" href="mailto:kachhiyarutvik04@gmail.com">Email directly</a>
+          </div>
+        </form>
+
+        <div class="contact-info card-mini">
+          <h4>Let's connect</h4>
+          <p>Email: <a href="mailto:kachhiyarutvik04@gmail.com">kachhiyarutvik04@gmail.com</a></p>
+          <p>Phone: +91 6352438282</p>
+          <p>Links:
+            <a href="https://github.com/rutvik-max" target="_blank">GitHub</a> ·
+            <a href="https://www.linkedin.com/in/rutvikkachhiya/" target="_blank">LinkedIn</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <p>Made with ❤️ — Rutvik Kachhiya • <a href="#resume">Resume</a></p>
+      </div>
+    </footer>
+
+    <!-- Modal for project details -->
+    <div id="projectModal" class="modal" aria-hidden="true">
+      <div class="modal-body">
+        <button class="modal-close" aria-label="Close">×</button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js" defer></script>
+  <script>feather.replace()</script>
+</body>
+</html>
